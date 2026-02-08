@@ -5,12 +5,12 @@ First Repository
 
 ## <ins>Table of Contents<ins/>
 
-- Project Title
-- Description
-- Tools Used
-- Files Used
-- How to Run Program
-- Additional Info
+- [Project Title](#Project-Title)
+- [Description](#Description)
+- [Tools Used](#Tools-Used)
+- [Files Used](#Files-Used)
+- [How to Run Program](#How-to-Run-Program)
+- [Additional Info](#Addtional-Info)
 
 ## <ins>Project Title<ins/>
 
@@ -26,16 +26,14 @@ I used the LinkedIn Learning video assignments to learn more of the basic of Git
 
 ## <ins>Files Used<ins/>
 
-I used the Basic Markdown Syntax file to figure out how to use underline, bold, italics, etc.. Additionally, the instructions from Professor Arens to get an example was helpful to use for basic outling,
+I used the Basic Markdown Syntax file to figure out how to use underline, bold, italics, etc..
 
 ## <ins>How to Run Program<ins/>
 
+This is a spot where I would include pictures and or files that I used for the respository.
 Hello_World/
 └── 
-    │── README.md
-    │── pgmname1.R
-    │── filename1.csv
-    │── examples.html
+    │── [Basic Markdown Syntax](#https://docs.github.com/en/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax)
 
 ## <ins>Additional Info<ins/>
 
