@@ -31,9 +31,7 @@ I used the Basic Markdown Syntax file to figure out how to use underline, bold, 
 ## <ins>How to Run Program<ins/>
 
 This is a spot where I would include pictures and or files that I used for the respository.
-Hello_World/
-└── 
-    │── [Basic Markdown Syntax](#https://docs.github.com/en/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax)
+[Basic Markdown Syntax](#https://docs.github.com/en/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax)
 
 ## <ins>Additional Info<ins/>
 
